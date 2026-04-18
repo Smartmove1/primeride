@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - PrimeRide Rentals</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">Prime<span>Ride</span></a>
+      <nav class="navbar__links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="vehicles.html">Vehicles</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero page-hero--contact">
+    <div class="page-hero__overlay"></div>
+    <div class="container page-hero__content fade-in-load">
+      <p class="page-hero__breadcrumb"><a href="index.html">Home</a> / Contact</p>
+      <h1>Get In Touch</h1>
+      <p>Have a question or ready to book? We'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-page section-pad">
+    <div class="container contact-page__inner">
+
+      <!-- CONTACT INFO -->
+      <div class="contact-info reveal-left">
+        <h2>Contact Information</h2>
+        <p class="contact-info__sub">Reach us through any of these channels and we'll respond within hours.</p>
+
+        <div class="contact-info__item">
+          <div class="contact-info__icon"><i class="ri-map-pin-4-fill"></i></div>
+          <div>
+            <h4>Our Address</h4>
+            <p>1285 Avenue of the Americas,<br />New York, NY 10019</p>
+          </div>
+        </div>
+        <div class="contact-info__item">
+          <div class="contact-info__icon"><i class="ri-phone-fill"></i></div>
+          <div>
+            <h4>Phone Number</h4>
+            <p>+1 (800) 555-7746</p>
+            <p>+1 (800) 555-9921</p>
+          </div>
+        </div>
+        <div class="contact-info__item">
+          <div class="contact-info__icon"><i class="ri-mail-fill"></i></div>
+          <div>
+            <h4>Email Address</h4>
+            <p>movesmart81@gmail.com</p>
+            <p>movesmart81@gmail.com</p>
+          </div>
+        </div>
+        <div class="contact-info__item">
+          <div class="contact-info__icon"><i class="ri-time-fill"></i></div>
+          <div>
+            <h4>Working Hours</h4>
+            <p>Mon - Fri: 7:00 AM - 10:00 PM</p>
+            <p>Sat - Sun: 8:00 AM - 8:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTACT FORM -->
+      <div class="contact-form-wrapper reveal-right">
+        <form class="contact-form" id="contactForm" novalidate>
+          <h2>Send Us a Message</h2>
+          <div class="form-row">
+            <div class="field-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" name="firstName" placeholder="Smart" required />
+              <span class="field-error" id="firstNameError"></span>
+            </div>
+            <div class="field-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Move" required />
+              <span class="field-error" id="lastNameError"></span>
+            </div>
+          </div>
+          <div class="field-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="smartmove81@gmail.com" required />
+            <span class="field-error" id="emailError"></span>
+          </div>
+          <div class="field-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" />
+          </div>
+          <div class="field-group">
+            <label for="service">Service of Interest</label>
+            <select id="service" name="service">
+              <option value="">Select a service...</option>
+              <option>Airport Transfer</option>
+              <option>City Ride</option>
+              <option>Wedding Rental</option>
+              <option>Business Travel</option>
+              <option>Custom Quote</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your travel needs..." required></textarea>
+            <span class="field-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          <div class="form-success" id="formSuccess">
+             Thank you! We'll be in touch within 24 hours.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MAP PLACEHOLDER -->
+  <section class="map-section reveal">
+    <div class="map-placeholder">
+      <div class="map-placeholder__inner">
+        <div class="map-pin"><i class="ri-map-pin-4-fill"></i></div>
+        <h3>PrimeRide Headquarters</h3>
+        <p>1285 Avenue of the Americas, New York, NY 10019</p>
+        <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn--primary">Open in Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo">Prime<span>Ride</span></a>
+        <p>Premium car rental services for every journey.</p>
+        <div class="footer__newsletter">
+          <input type="email" placeholder="Your email address" />
+          <button class="btn btn--primary">Subscribe</button>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Top Cities</h4>
+        <ul>
+          <li><a href="#">New York</a></li>
+          <li><a href="#">London</a></li>
+          <li><a href="#">Berlin</a></li>
+          <li><a href="#">Los Angeles</a></li>
+          <li><a href="#">Paris</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="vehicles.html">Fleet</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Intercity Rides</h4>
+        <ul>
+          <li><a href="#">New York - Washington</a></li>
+          <li><a href="#">New York - Philadelphia</a></li>
+          <li><a href="#">Abu Dhabi - Dubai</a></li>
+          <li><a href="#">London - Birmingham</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2024 PrimeRide Rentals. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Legal Notice</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>

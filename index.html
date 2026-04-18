@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrimeRide Rentals - Premium Car Rental Experience</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">Prime<span>Ride</span></a>
+      <nav class="navbar__links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="vehicles.html">Vehicles</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg-overlay"></div>
+    <div class="container hero__content fade-in-load">
+      <p class="hero__tagline">Luxury. Comfort. Freedom.</p>
+      <h1 class="hero__title">Premium Car Rental<br />Experience</h1>
+      <p class="hero__sub">Drive the finest vehicles at unbeatable rates. From city rides to cross-country journeys, we've got you covered.</p>
+      <a href="vehicles.html" class="btn btn--primary">Explore Fleet</a>
+    </div>
+
+    <!-- BOOKING FORM -->
+    <div class="booking-form container fade-in-load" style="animation-delay:0.3s">
+      <div class="booking-form__tabs">
+        <button class="booking-tab active" data-tab="distance">Distance</button>
+        <button class="booking-tab" data-tab="hourly">Hourly</button>
+        <button class="booking-tab" data-tab="flatrate">Flat Rate</button>
+      </div>
+      <div class="booking-form__fields">
+        <div class="field-group">
+          <label for="pickup">Pick Up Location</label>
+          <input type="text" id="pickup" placeholder="Enter pick-up address" />
+        </div>
+        <div class="field-group">
+          <label for="dropoff">Drop Off Location</label>
+          <input type="text" id="dropoff" placeholder="Enter drop-off address" />
+        </div>
+        <div class="field-group">
+          <label for="triptype">Trip Type</label>
+          <select id="triptype">
+            <option>One Way</option>
+            <option>Round Trip</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="date">Date</label>
+          <input type="date" id="date" />
+        </div>
+        <div class="field-group">
+          <label for="time">Pick Up Time</label>
+          <input type="time" id="time" />
+        </div>
+        <button class="btn btn--dark" id="reserveBtn">Reserve Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section-pad" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-sub">Tailored mobility solutions for every occasion — airport runs to grand arrivals.</p>
+      </div>
+      <div class="services__grid">
+        <div class="service-card reveal" style="--delay:0s">
+          <div class="service-card__img">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=400&q=80" alt="Airport Transfers" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3>Airport Transfers</h3>
+            <p>Real-time flight tracking, on-time pickups, and seamless transitions from tarmac to destination.</p>
+            <a href="services.html" class="btn btn--outline">Read More</a>
+          </div>
+        </div>
+        <div class="service-card reveal" style="--delay:0.1s">
+          <div class="service-card__img">
+            <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=400&q=80" alt="City Rides" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3>City Rides</h3>
+            <p>Comfortable, chauffeured rides across the city — perfect for daily commutes or night out.</p>
+            <a href="services.html" class="btn btn--outline">Read More</a>
+          </div>
+        </div>
+        <div class="service-card reveal" style="--delay:0.2s">
+          <div class="service-card__img">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&q=80" alt="Wedding Rentals" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3>Wedding Rentals</h3>
+            <p>Make your special day unforgettable with our curated fleet of luxury bridal vehicles.</p>
+            <a href="services.html" class="btn btn--outline">Read More</a>
+          </div>
+        </div>
+        <div class="service-card reveal" style="--delay:0.3s">
+          <div class="service-card__img">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&q=80" alt="Business Travel" loading="lazy" />
+          </div>
+          <div class="service-card__body">
+            <h3>Business Travel</h3>
+            <p>Focus on the deal, not the road. Executive-class rides for corporate events and meetings.</p>
+            <a href="services.html" class="btn btn--outline">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLEET -->
+  <section class="fleet section-pad" id="fleet">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Our Fleet</h2>
+        <p class="section-sub">Sedans, limousines, SUVs, and crossovers — a fleet built for every journey.</p>
+      </div>
+      <div class="fleet__filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="luxury">Luxury</button>
+        <button class="filter-btn" data-filter="business">Business</button>
+        <button class="filter-btn" data-filter="suv">SUV</button>
+      </div>
+      <div class="fleet__grid" id="fleetGrid">
+        <div class="car-card reveal" data-category="luxury">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=500&q=80" alt="Mercedes S-Class" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Mercedes S-Class</h3>
+            <div class="car-card__specs"><span><i class="ri-user-fill"></i> 4</span><span><i class="ri-door-fill"></i> 4</span><span><i class="ri-star-fill"></i> Luxury</span></div>
+          </div>
+        </div>
+        <div class="car-card reveal" data-category="luxury">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=500&q=80" alt="BMW 7 Series" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>BMW 7 Series</h3>
+            <div class="car-card__specs"><span><i class="ri-user-fill"></i> 4</span><span><i class="ri-door-fill"></i> 4</span><span><i class="ri-star-fill"></i> Luxury</span></div>
+          </div>
+        </div>
+        <div class="car-card reveal" data-category="business">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?w=500&q=80" alt="Audi A8" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Audi A8</h3>
+            <div class="car-card__specs"><span><i class="ri-user-fill"></i> 4</span><span><i class="ri-door-fill"></i> 4</span><span><i class="ri-star-fill"></i> Business</span></div>
+          </div>
+        </div>
+        <div class="car-card reveal" data-category="suv">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=500&q=80" alt="Cadillac Escalade" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Cadillac Escalade</h3>
+            <div class="car-card__specs"><span><i class="ri-user-fill"></i> 7</span><span><i class="ri-door-fill"></i> 4</span><span><i class="ri-star-fill"></i> SUV</span></div>
+          </div>
+        </div>
+        <div class="car-card reveal" data-category="business">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0729?w=500&q=80" alt="Mercedes V-Class" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Mercedes V-Class</h3>
+            <div class="car-card__specs"><span><i class="ri-user-fill"></i> 6</span><span><i class="ri-door-fill"></i> 4</span><span><i class="ri-star-fill"></i> Business</span></div>
+          </div>
+        </div>
+        <div class="car-card reveal" data-category="suv">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1617531653332-bd46c16f7d5f?w=500&q=80" alt="Range Rover" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Range Rover</h3>
+            <div class="car-card__specs"><span><i class="ri-user-fill"></i> 5</span><span><i class="ri-door-fill"></i> 4</span><span><i class="ri-star-fill"></i> SUV</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="fleet__cta reveal">
+        <a href="vehicles.html" class="btn btn--primary">View All Vehicles</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="section-sub">We take pride in delivering world-class service with first-rate customer care.</p>
+      </div>
+      <div class="why__grid">
+        <div class="why-card reveal" style="--delay:0s">
+          <div class="why-card__icon">📲</div>
+          <h3>Easy Online Booking</h3>
+          <p>Reserve your vehicle in minutes with our streamlined booking system — available 24/7.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.1s">
+          <div class="why-card__icon">🎩</div>
+          <h3>Professional Drivers</h3>
+          <p>Our certified chauffeurs are punctual, discreet, and trained for the highest service standards.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.2s">
+          <div class="why-card__icon">🚗</div>
+          <h3>Wide Range of Cars</h3>
+          <p>From compact sedans to executive SUVs — we have the right vehicle for every occasion.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.3s">
+          <div class="why-card__icon">💳</div>
+          <h3>Affordable Pricing</h3>
+          <p>Transparent pricing with no hidden fees. Premium experience at competitive rates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMO SECTION -->
+  <section class="promo section-pad">
+    <div class="container promo__inner">
+      <div class="promo__text reveal-left">
+        <p class="promo__badge">Special Offer</p>
+        <h2 class="promo__title">Only Today<br /><span>$75/day</span></h2>
+        <p class="promo__vehicle">Cadillac Escalade</p>
+        <ul class="promo__list">
+          <li>✓ Up to 8 Passengers</li>
+          <li>✓ Incredible Sound System</li>
+          <li>✓ Fiber Optic Lights</li>
+          <li>✓ Bar Area with Fridge</li>
+          <li>✓ Tinted Windows</li>
+          <li>✓ Multipurpose Designed Limo</li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary">Reserve Now</a>
+      </div>
+      <div class="promo__img reveal-right">
+        <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&q=80" alt="Cadillac Escalade" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo">Prime<span>Ride</span></a>
+        <p>Premium car rental services for every journey. Luxury, comfort, and reliability — guaranteed.</p>
+        <div class="footer__newsletter">
+          <input type="email" placeholder="Your email address" />
+          <button class="btn btn--primary">Subscribe</button>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Top Cities</h4>
+        <ul>
+          <li><a href="#">New York</a></li>
+          <li><a href="#">London</a></li>
+          <li><a href="#">Berlin</a></li>
+          <li><a href="#">Los Angeles</a></li>
+          <li><a href="#">Paris</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="vehicles.html">Fleet</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Intercity Rides</h4>
+        <ul>
+          <li><a href="#">New York – Washington</a></li>
+          <li><a href="#">New York – Philadelphia</a></li>
+          <li><a href="#">Abu Dhabi – Dubai</a></li>
+          <li><a href="#">London – Birmingham</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2024 PrimeRide Rentals. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Legal Notice</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>

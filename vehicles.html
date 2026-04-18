@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vehicles - PrimeRide Rentals</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">Prime<span>Ride</span></a>
+      <nav class="navbar__links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="vehicles.html" class="active">Vehicles</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero__overlay"></div>
+    <div class="container page-hero__content fade-in-load">
+      <p class="page-hero__breadcrumb"><a href="index.html">Home</a> / Vehicles</p>
+      <h1>Our Fleet</h1>
+      <p>Choose from our handpicked selection of premium vehicles for every occasion.</p>
+    </div>
+  </section>
+
+  <!-- VEHICLES SECTION -->
+  <section class="vehicles-page section-pad">
+    <div class="container">
+      <div class="vehicles-page__controls reveal">
+        <div class="vehicles-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="luxury">Luxury</button>
+          <button class="filter-btn" data-filter="business">Business</button>
+          <button class="filter-btn" data-filter="suv">SUV</button>
+        </div>
+        <div class="vehicles-sort">
+          <select id="sortSelect">
+            <option value="">Sort By</option>
+            <option value="name-asc">Name A-Z</option>
+            <option value="name-desc">Name Z-A</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="vehicles-grid" id="vehiclesGrid">
+
+        <div class="car-card reveal" data-category="luxury" data-name="Bentley Continental">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500&q=80" alt="Bentley Continental" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Bentley Continental</h3>
+            <div class="car-card__specs"><span> <i class="ri-user-fill"></i>4</span><span> <i class="ri-door-open-fill"></i> 2</span><span> <i class="ri-star-fill"></i> Luxury</span></div>
+            <a href="contact.html" class="btn btn--outline btn--sm">Book Now</a>
+          </div>
+        </div>
+
+        <div class="car-card reveal" data-category="luxury" data-name="Mercedes S-Class">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=500&q=80" alt="Mercedes S-Class" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Mercedes S-Class</h3>
+            <div class="car-card__specs"><span> <i class="ri-user-fill"></i>4</span><span> <i class="ri-door-open-fill"></i> 4</span><span> <i class="ri-star-fill"></i> Luxury</span></div>
+            <a href="contact.html" class="btn btn--outline btn--sm">Book Now</a>
+          </div>
+        </div>
+
+        <div class="car-card reveal" data-category="luxury" data-name="Rolls-Royce Ghost">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=500&q=80" alt="Rolls-Royce Ghost" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Rolls-Royce Ghost</h3>
+            <div class="car-card__specs"><span> <i class="ri-user-fill"></i>4</span><span> <i class="ri-door-open-fill"></i> 4</span><span> <i class="ri-star-fill"></i> Luxury</span></div>
+            <a href="contact.html" class="btn btn--outline btn--sm">Book Now</a>
+          </div>
+        </div>
+
+        <div class="car-card reveal" data-category="business" data-name="Audi A8">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?w=500&q=80" alt="Audi A8" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Audi A8</h3>
+            <div class="car-card__specs"><span> <i class="ri-user-fill"></i>4</span><span> <i class="ri-door-open-fill"></i> 4</span><span> <i class="ri-briefcase-line"></i> Business</span></div>
+            <a href="contact.html" class="btn btn--outline btn--sm">Book Now</a>
+          </div>
+        </div>
+
+        <div class="car-card reveal" data-category="business" data-name="BMW 7 Series">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=500&q=80" alt="BMW 7 Series" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>BMW 7 Series</h3>
+            <div class="car-card__specs"><span> <i class="ri-user-fill"></i>4</span><span> <i class="ri-door-open-fill"></i> 4</span><span> <i class="ri-briefcase-line"></i> Business</span></div>
+            <a href="contact.html" class="btn btn--outline btn--sm">Book Now</a>
+          </div>
+        </div>
+
+        <div class="car-card reveal" data-category="business" data-name="Mercedes V-Class">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0729?w=500&q=80" alt="Mercedes V-Class" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Mercedes V-Class</h3>
+            <div class="car-card__specs"><span> <i class="ri-user-fill"></i>6</span><span> <i class="ri-door-open-fill"></i> 4</span><span> <i class="ri-briefcase-line"></i> Business</span></div>
+            <a href="contact.html" class="btn btn--outline btn--sm">Book Now</a>
+          </div>
+        </div>
+
+        <div class="car-card reveal" data-category="suv" data-name="Cadillac Escalade">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=500&q=80" alt="Cadillac Escalade" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Cadillac Escalade</h3>
+            <div class="car-card__specs"><span> <i class="ri-user-fill"></i>7</span><span> <i class="ri-door-open-fill"></i> 4</span><span> <i class="ri-truck-line"></i> SUV</span></div>
+            <a href="contact.html" class="btn btn--outline btn--sm">Book Now</a>
+          </div>
+        </div>
+
+        <div class="car-card reveal" data-category="suv" data-name="Range Rover">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1617531653332-bd46c16f7d5f?w=500&q=80" alt="Range Rover" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Range Rover</h3>
+            <div class="car-card__specs"><span> <i class="ri-user-fill"></i> 5</span><span> <i class="ri-door-open-fill"></i> 4</span><span> <i class="ri-truck-line"></i> SUV</span></div>
+            <a href="contact.html" class="btn btn--outline btn--sm">Book Now</a>
+          </div>
+        </div>
+
+        <div class="car-card reveal" data-category="suv" data-name="Toyota Land Cruiser">
+          <div class="car-card__img"><img src="https://images.unsplash.com/photo-1606611013016-a3b1f6360a6f?w=500&q=80" alt="Toyota Land Cruiser" loading="lazy" /></div>
+          <div class="car-card__body">
+            <h3>Toyota Land Cruiser</h3>
+            <div class="car-card__specs"><span> <i class="ri-user-fill"></i>7</span><span> <i class="ri-door-open-fill"></i> 4</span><span> <i class="ri-truck-line"></i> SUV</span></div>
+            <a href="contact.html" class="btn btn--outline btn--sm">Book Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo">Prime<span>Ride</span></a>
+        <p>Premium car rental services for every journey.</p>
+        <div class="footer__newsletter">
+          <input type="email" placeholder="Your email address" />
+          <button class="btn btn--primary">Subscribe</button>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Top Cities</h4>
+        <ul>
+          <li><a href="#">New York</a></li>
+          <li><a href="#">London</a></li>
+          <li><a href="#">Berlin</a></li>
+          <li><a href="#">Los Angeles</a></li>
+          <li><a href="#">Paris</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="vehicles.html">Fleet</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Intercity Rides</h4>
+        <ul>
+          <li><a href="#">New York - Washington</a></li>
+          <li><a href="#">New York - Philadelphia</a></li>
+          <li><a href="#">Abu Dhabi - Dubai</a></li>
+          <li><a href="#">London - Birmingham</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2024 PrimeRide Rentals. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Legal Notice</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services - PrimeRide Rentals</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">Prime<span>Ride</span></a>
+      <nav class="navbar__links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="vehicles.html">Vehicles</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero page-hero--services">
+    <div class="page-hero__overlay"></div>
+    <div class="container page-hero__content fade-in-load">
+      <p class="page-hero__breadcrumb"><a href="index.html">Home</a> / Services</p>
+      <h1>Our Services</h1>
+      <p>From airport transfers to executive travel — we deliver excellence at every mile.</p>
+    </div>
+  </section>
+
+  <!-- SERVICES DETAIL -->
+  <section class="services-detail section-pad">
+    <div class="container">
+
+      <div class="service-detail-card reveal">
+        <div class="service-detail-card__img">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=700&q=80" alt="Airport Transfers" loading="lazy" />
+        </div>
+        <div class="service-detail-card__body">
+          <div class="service-detail-card__icon"><i class="ri-airplane-line"></i></div>
+          <h2>Airport Transfers</h2>
+          <p>Start and end your trip stress-free. We monitor your flight in real time, ensuring our chauffeur is there whether you arrive early or late. No waiting, no hassle — just a smooth transition from the airport to your destination.</p>
+          <ul class="service-features">
+            <li>Real-time flight tracking</li>
+            <li>Meet & greet at arrivals</li>
+            <li>Luggage assistance</li>
+            <li>All major airports covered</li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary">Book This Service</a>
+        </div>
+      </div>
+
+      <div class="service-detail-card service-detail-card--reverse reveal">
+        <div class="service-detail-card__img">
+          <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=700&q=80" alt="City Rides" loading="lazy" />
+        </div>
+        <div class="service-detail-card__body">
+          <div class="service-detail-card__icon"><i class="ri-city-line"></i></div>
+          <h2>City Rides</h2>
+          <p>Navigate the city in style. Whether it's your morning commute, an evening out, or a multi-stop day, our professional chauffeurs will get you there comfortably and on time — every single time.</p>
+          <ul class="service-features">
+            <li>On-demand & scheduled rides</li>
+            <li>Hourly hire available</li>
+            <li>Multiple stops supported</li>
+            <li>24/7 availability</li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary">Book This Service</a>
+        </div>
+      </div>
+
+      <div class="service-detail-card reveal">
+        <div class="service-detail-card__img">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=80" alt="Wedding Rentals" loading="lazy" />
+        </div>
+        <div class="service-detail-card__body">
+          <div class="service-detail-card__icon">💍</div>
+          <h2>Wedding Rentals</h2>
+          <p>Your wedding day deserves perfection. Our curated bridal fleet — adorned and immaculate — ensures you arrive in elegant style. From the church to the reception, we handle every detail so you can focus on your celebration.</p>
+          <ul class="service-features">
+            <li>Decorated vehicles available</li>
+            <li>Dedicated wedding coordinator</li>
+            <li>Multiple vehicle packages</li>
+            <li>Custom route planning</li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary">Book This Service</a>
+        </div>
+      </div>
+
+      <div class="service-detail-card service-detail-card--reverse reveal">
+        <div class="service-detail-card__img">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=700&q=80" alt="Business Travel" loading="lazy" />
+        </div>
+        <div class="service-detail-card__body">
+          <div class="service-detail-card__icon"><i class="ri-briefcase-line"></i></div>
+          <h2>Business Travel</h2>
+          <p>Arrive prepared. Our executive travel service provides a quiet, professional environment so you can work, prepare, or simply unwind between meetings. Trusted by leading corporations and executives worldwide.</p>
+          <ul class="service-features">
+            <li>Executive-class vehicles</li>
+            <li>Wi-Fi onboard available</li>
+            <li>Corporate accounts</li>
+            <li>Confidential & discreet</li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary">Book This Service</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip">
+    <div class="container cta-strip__inner reveal">
+      <div class="cta-strip__text">
+        <h2>Ready to ride in style?</h2>
+        <p>Contact our team and get a custom quote within minutes.</p>
+      </div>
+      <a href="contact.html" class="btn btn--primary">Get a Quote</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo">Prime<span>Ride</span></a>
+        <p>Premium car rental services for every journey.</p>
+        <div class="footer__newsletter">
+          <input type="email" placeholder="Your email address" />
+          <button class="btn btn--primary">Subscribe</button>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Top Cities</h4>
+        <ul>
+          <li><a href="#">New York</a></li>
+          <li><a href="#">London</a></li>
+          <li><a href="#">Berlin</a></li>
+          <li><a href="#">Los Angeles</a></li>
+          <li><a href="#">Paris</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="vehicles.html">Fleet</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Intercity Rides</h4>
+        <ul>
+          <li><a href="#">New York - Washington</a></li>
+          <li><a href="#">New York - Philadelphia</a></li>
+          <li><a href="#">Abu Dhabi - Dubai</a></li>
+          <li><a href="#">London - Birmingham</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2024 PrimeRide Rentals. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Legal Notice</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
